@@ -1,0 +1,109 @@
+.container {
+  background-color: var(--color-neutral-800);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-24);
+  border: 1px solid var(--color-neutral-700);
+  margin-top: var(--spacing-24);
+}
+
+.title {
+  font-size: var(--font-lg);
+  font-weight: var(--weight-semibold);
+  color: var(--color-neutral-100);
+  margin-bottom: var(--spacing-24);
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table th {
+  text-align: left;
+  padding: var(--spacing-12) var(--spacing-16);
+  color: var(--color-neutral-400);
+  font-weight: var(--weight-medium);
+  font-size: var(--font-sm);
+  border-bottom: 1px solid var(--color-neutral-700);
+  white-space: nowrap;
+}
+
+.amountHeader {
+  text-align: right !important;
+}
+
+.actionHeader {
+  text-align: right !important;
+}
+
+.row {
+  border-bottom: 1px solid var(--color-neutral-700);
+  transition: background-color 0.2s ease;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row:hover {
+  background-color: var(--color-neutral-900);
+}
+
+.table td {
+  padding: var(--spacing-16);
+  vertical-align: middle;
+}
+
+.date {
+  color: var(--color-neutral-400);
+  font-size: var(--font-sm);
+  white-space: nowrap;
+}
+
+.description {
+  color: var(--color-neutral-100);
+  font-weight: var(--weight-medium);
+  font-size: var(--font-base);
+}
+
+.amount {
+  text-align: right;
+  font-weight: var(--weight-bold);
+  font-size: var(--font-base);
+  white-space: nowrap;
+}
+
+.income {
+  color: var(--color-green-500);
+}
+
+.expense {
+  color: var(--color-red-500);
+}
+
+.actionCell {
+  text-align: right;
+}
+
+.deleteButton {
+  color: var(--color-neutral-500);
+  transition: color 0.2s ease;
+  padding: var(--spacing-4);
+  border-radius: var(--radius-sm);
+}
+
+.deleteButton:hover {
+  color: var(--color-red-500);
+  background-color: var(--color-red-900);
+}
+
+.emptyState {
+  text-align: center;
+  padding: var(--spacing-40) !important;
+  color: var(--color-neutral-500);
+  font-size: var(--font-sm);
+}

@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Antigravity Expense Tracker
 
-## Getting Started
+A beautiful, responsive, completely custom expense tracker web application built entirely around the `design-tokens.ts` color, typography, and spacing system.
 
-First, run the development server:
+## Features
+- **Custom Design System**: Uses 100% vanilla CSS variables powered by design tokens for colors, spacing, radius, and fonts.
+- **Dynamic Dashboard**: Responsive grid layout with overview statistics.
+- **Transaction Management**: Add expense/income entries with categories.
+- **Status Cards**: Real-time totals for balance, income, and expenses with trend tracking.
+- **Interactive SVG Charts**: Pure SVG donut charts showing expenses broken down by category (Food, Transport, Shopping, Health, Entertainment, Other).
+- **Dark Mode UI**: Clean, modern dark aesthetic.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Tech Stack
+- Next.js 14 (App Router)
+- React
+- TypeScript
+- Vanilla CSS Modules (No Tailwind)
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Setup and Running
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Since Node.js via NVM might not be available in all your terminal sessions automatically, make sure you've loaded `nvm` if your terminal says `command not found: npm`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Initialize NVM in your terminal** (if needed):
+   ```bash
+   export NVM_DIR="$HOME/.nvm"
+   [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+   ```
 
-## Learn More
+2. **Install modules**:
+   ```bash
+   npm install
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+3. **Run the development server**:
+   ```bash
+   npm run dev
+   ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+4. **View**: Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project Structure
+- `src/app/page.tsx`: Main dashboard and layout.
+- `src/components/`: Reusable, modular UI components (`StatCard`, `ExpenseList`, `DonutChart`, `CategoryBadge`, `AddExpenseModal`, `Sidebar`).
+- `src/context/ExpenseContext.tsx`: React Context for managing application state.
+- `src/lib/tokens.ts` / `src/app/globals.css`: Core design definitions.

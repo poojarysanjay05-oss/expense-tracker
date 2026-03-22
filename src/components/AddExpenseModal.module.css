@@ -1,0 +1,167 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: var(--spacing-16);
+}
+
+.modal {
+  background-color: var(--color-neutral-800);
+  border-radius: var(--radius-lg);
+  width: 100%;
+  max-width: 500px;
+  border: 1px solid var(--color-neutral-700);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+}
+
+@keyframes slideUp {
+  0% { transform: translateY(20px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-24);
+  border-bottom: 1px solid var(--color-neutral-700);
+}
+
+.title {
+  font-size: var(--font-xl);
+  font-weight: var(--weight-bold);
+  color: var(--color-neutral-100);
+  margin: 0;
+}
+
+.closeButton {
+  color: var(--color-neutral-400);
+  padding: var(--spacing-8);
+  border-radius: var(--radius-sm);
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  margin: calc(var(--spacing-8) * -1);
+}
+
+.closeButton:hover {
+  background-color: var(--color-neutral-700);
+  color: var(--color-neutral-100);
+}
+
+.form {
+  padding: var(--spacing-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-20);
+}
+
+.typeSelector {
+  display: flex;
+  background-color: var(--color-neutral-900);
+  padding: var(--spacing-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-neutral-700);
+}
+
+.typeButton {
+  flex: 1;
+  padding: var(--spacing-8) var(--spacing-16);
+  border-radius: var(--radius-sm);
+  font-weight: var(--weight-semibold);
+  font-size: var(--font-sm);
+  color: var(--color-neutral-400);
+  transition: all 0.2s ease;
+}
+
+.typeButton.activeExpense {
+  background-color: var(--color-red-500);
+  color: white;
+}
+
+.typeButton.activeIncome {
+  background-color: var(--color-green-500);
+  color: white;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+  flex: 1;
+}
+
+.row {
+  display: flex;
+  gap: var(--spacing-16);
+}
+
+.label {
+  font-size: var(--font-sm);
+  font-weight: var(--weight-medium);
+  color: var(--color-neutral-300);
+}
+
+.input, .select {
+  width: 100%;
+  background-color: var(--color-neutral-900);
+  border: 1px solid var(--color-neutral-700);
+  color: var(--color-neutral-100);
+  padding: var(--spacing-12) var(--spacing-16);
+  border-radius: var(--radius-md);
+  font-size: var(--font-base);
+  transition: border-color 0.2s ease;
+  outline: none;
+}
+
+.input:focus, .select:focus {
+  border-color: var(--color-blue-500);
+}
+
+.input:disabled, .select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.amountInputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.currencySymbol {
+  position: absolute;
+  left: var(--spacing-16);
+  color: var(--color-neutral-400);
+  font-size: var(--font-base);
+  pointer-events: none;
+}
+
+.amountInput {
+  padding-left: var(--spacing-32);
+}
+
+.submitButton {
+  background-color: var(--color-blue-500);
+  color: white;
+  font-weight: var(--weight-semibold);
+  font-size: var(--font-base);
+  padding: var(--spacing-12);
+  border-radius: var(--radius-md);
+  margin-top: var(--spacing-8);
+  transition: background-color 0.2s ease;
+}
+
+.submitButton:hover {
+  background-color: var(--color-blue-600);
+}

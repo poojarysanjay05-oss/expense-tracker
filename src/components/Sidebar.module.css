@@ -1,0 +1,87 @@
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background-color: var(--color-neutral-800);
+  border-right: 1px solid var(--color-neutral-700);
+  display: flex;
+  flex-direction: column;
+  padding: var(--spacing-24);
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-12);
+  margin-bottom: var(--spacing-48);
+}
+
+.logoIcon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, var(--color-blue-400), var(--color-blue-600));
+}
+
+.logoText {
+  font-weight: var(--weight-bold);
+  font-size: var(--font-lg);
+  color: var(--color-neutral-100);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-8);
+  flex: 1;
+}
+
+.navItem {
+  padding: var(--spacing-12) var(--spacing-16);
+  border-radius: var(--radius-md);
+  color: var(--color-neutral-300);
+  font-weight: var(--weight-medium);
+  font-size: var(--font-base);
+  transition: all 0.2s ease;
+}
+
+.navItem:hover {
+  background-color: var(--color-neutral-700);
+  color: var(--color-neutral-100);
+}
+
+.navItem.active {
+  background-color: var(--color-blue-500);
+  color: white;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-12);
+  margin-top: auto;
+  padding-top: var(--spacing-24);
+  border-top: 1px solid var(--color-neutral-700);
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-purple-500);
+}
+
+.userName {
+  font-weight: var(--weight-semibold);
+  font-size: var(--font-sm);
+  color: var(--color-neutral-100);
+  margin: 0;
+}
+
+.userRole {
+  font-size: var(--font-xs);
+  color: var(--color-neutral-400);
+  margin: 0;
+}
